@@ -1,6 +1,5 @@
 import { useState, useEffect, createContext, useContext } from "react";
 import { getPopularMovies, searchMovies } from "../Services/api";
-// import { MovieContext } from "./movieContextValue.js";
 
 const MovieContext = createContext();
 export const useMovieContext = () => useContext(MovieContext);
